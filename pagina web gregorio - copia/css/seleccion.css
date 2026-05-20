@@ -1,0 +1,178 @@
+body{
+    background-color: black;
+    overflow-y: hidden;
+}
+
+#juegos {
+    position: relative;
+    width: 350px;
+    transition: all 0.3s ease;
+    top: 150px;
+    left: 60px;
+  }
+  
+  #juegos img:first-child {
+    box-shadow: 0 60px 60px -60x rgba(0, 30, 255, 0.5);
+    border-radius: 4px;
+    object-fit: cover;
+    width: 100%;
+  }
+  
+  #juegos img:last-child {
+    position: absolute;
+    width: 200px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    transform: translateY(25%);
+    transition: 0.3s ease;
+    opacity: 0;
+  }
+  
+  #juegos:hover {
+    transform: perspective(250px) rotateX(10deg) translateY(-5%) translateZ(0);
+  }
+  
+  #juegos::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(
+      to bottom,
+      transparent 10%,
+      rgba(0, 0, 0, 0.5) 50%,
+      rgba(0, 0, 0) 95%
+    );
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+  
+  #juegos:hover::before {
+    opacity: 1;
+  }
+  
+  #juegos:hover img:last-child {
+    opacity: 1;
+    transform: translateY(10%);
+  }
+
+
+  /** libros **/ 
+
+  #libros {
+    position: relative;
+    width: 380px;
+    transition: all 0.3s ease;
+    left: 550px;
+    top: -360px;
+  }
+  
+  #libros img:first-child {
+    box-shadow: 0 60px 60px -60x rgba(0, 30, 255, 0.5);
+    border-radius: 4px;
+    object-fit: cover;
+    width: 100%;
+  }
+  
+  #libros img:last-child {
+    position: absolute;
+    width: 300px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    transform: translateY(25%);
+    transition: 0.3s ease;
+    opacity: 0;
+  }
+  
+  #libros:hover {
+    transform: perspective(250px) rotateX(10deg) translateY(-5%) translateZ(0);
+  }
+  
+  #libros::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(
+      to bottom,
+      transparent 10%,
+      rgba(0, 0, 0, 0.5) 50%,
+      rgba(0, 0, 0) 95%
+    );
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+  
+  #libros:hover::before {
+    opacity: 1;
+  }
+  
+  #libros:hover img:last-child {
+    opacity: 1;
+    transform: translateY(10%);
+  }
+
+  /** programas **/
+
+  #programas {
+    position: relative;
+    width: 305px;
+    transition: all 0.3s ease;
+    left: 1068px;
+    top: -868px;
+  }
+  
+  #programas img:first-child {
+    box-shadow: 0 60px 60px -60x rgba(0, 30, 255, 0.5);
+    border-radius: 4px;
+    object-fit: cover;
+    width: 100%;
+  }
+  
+  #programas img:last-child {
+    position: absolute;
+    width: 220px;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    transform: translateY(25%);
+    transition: 0.3s ease;
+    opacity: 0;
+  }
+  
+  #programas:hover {
+    transform: perspective(250px) rotateX(10deg) translateY(-5%) translateZ(0);
+  }
+  
+  #programas::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(
+      to bottom,
+      transparent 10%,
+      rgba(0, 0, 0, 0.5) 50%,
+      rgba(0, 0, 0) 95%
+    );
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+  
+  #programas:hover::before {
+    opacity: 1;
+  }
+  
+  #programas:hover img:last-child {
+    opacity: 1;
+    transform: translateY(10%);
+  }
+  
